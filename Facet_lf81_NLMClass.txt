@@ -22,5 +22,8 @@ rule "Primo VE Marc - Lsr81"
 		replace string by string (TEMP"1","\\d","")
 		# mark with prefix for NLM mapping
 		add prefix (TEMP"1","nlm_")
+#per ExL instructions
+add prefix (TEMP"1","$$T")
+add suffix (TEMP"1","$$")
 		create pnx."search"."lsr81" with TEMP"1"
 end
